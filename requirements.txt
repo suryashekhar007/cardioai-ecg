@@ -6,12 +6,4 @@ matplotlib
 scikit-learn
 joblib
 wfdb
-reportlabstreamlit
-numpy
-pandas
-scipy
-matplotlib
-scikit-learn
-joblib
-wfdb
 reportlab
